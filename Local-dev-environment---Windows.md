@@ -10,9 +10,9 @@ To setup your local dev environment, you'll need to:
 
 ## Getting the source code
 * Install Git: 
-** Follow the instructions in: https://help.github.com/articles/set-up-git/
-** Use the GitHub Desktop app
-** We recommend using SSH (not HTTPS) - you'll need to generate SSH keys
+    * Follow the instructions in: https://help.github.com/articles/set-up-git/
+    * Use the GitHub Desktop app
+    * We recommend using SSH (not HTTPS) - you'll need to generate SSH keys
 
 * Create an account in GitHub
 * Clone the POC repo: 
