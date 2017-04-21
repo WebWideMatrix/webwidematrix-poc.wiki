@@ -1,4 +1,4 @@
-# Welcome to the webwidematrix-poc wiki!
+# Welcome to the POC wiki!
 
 For more information on the project visit our [web site](http://webwidematrix.org)
 
