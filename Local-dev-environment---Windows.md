@@ -34,7 +34,9 @@ To setup your local dev environment, you'll need to:
 * Meteor will also install the MongoDB database that's used in the POC
 
 ## Install Redis
-* 
+* Redis is an expressive in-memory key-value store, used in the POC for both cache & message-queue 
+    * Download & install Redis 3.2 from: https://github.com/MSOpenTech/redis/releases
+    * You may need to run the installer as Administrator
 
 
 
