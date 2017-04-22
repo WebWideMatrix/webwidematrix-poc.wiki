@@ -22,7 +22,7 @@ To setup your local dev environment, you'll need to:
 ## Install Python & an IDE
 * We will need to install many Python libraries, some of which have many dependencies, so it will save time to install a bundle such as Anaconda that includes many of the libraries we'll need
     * Download & install Anaconda for Python 2.7 (blue button) from: https://www.continuum.io/downloads
-* For IDE we recommend using PyCharm, however, it isn't free (at least until we'll obtain Open-Source licenses), so you can start by installing the Atom IDE which is free
+* For IDE we recommend using [PyCharm](https://www.jetbrains.com/pycharm/), however, it isn't free (at least until we'll obtain Open-Source licenses), so you can start by installing the Atom IDE which is free
     * Download & install Atom from: https://atom.io/
     * Once you install it, you can open the project folder (the repo you've cloned earlier)
 
