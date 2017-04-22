@@ -50,3 +50,8 @@ To setup your local dev environment, you'll need to:
     * You should see the name of the virtualenv in parans at the beginning of the command prompt
     * **HIGHLY EXTREMELY IMPORTANT NOTE**: always remember to activate your virtual environment, because otherwise you won't be using the right libraries (it will use the libraries installed on your machine, which may be of different version)
 
+## Run the Building Server
+* Add an environment variable: REDIS_CONFIGURE_KEYSPACE_NOTIFICATIONS = 1
+* Open a command prompt to the repo folder `webwidematrix-poc`
+* Go to the `fcs_body` folder, where most of the Meteor code is
+* Run: `meteor`
