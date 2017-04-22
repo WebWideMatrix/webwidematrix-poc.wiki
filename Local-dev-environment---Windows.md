@@ -37,6 +37,9 @@ To setup your local dev environment, you'll need to:
 * Redis is an expressive in-memory key-value store, used in the POC for both cache & message-queue 
     * Download & install Redis 3.2 from: https://github.com/MSOpenTech/redis/releases
     * You may need to run the installer as Administrator
+    * Add the Redis folder to your Path environment variable
 
+## Create a Python virtual environment & install dependencies
+* 
 
 
