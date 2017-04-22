@@ -30,7 +30,11 @@ To setup your local dev environment, you'll need to:
 ## Install Meteor
 * Meteor is used for the current implementation of the Building Server & Matrix Browser
     * Download & install Meteor from: https://www.meteor.com/install
-    * 
+    * You may need to run the installer as Administrator
+* Meteor will also install the MongoDB database that's used in the POC
+
+## Install Redis
+* 
 
 
 
