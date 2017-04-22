@@ -56,3 +56,13 @@ To setup your local dev environment, you'll need to:
 * Just to make sure you have it, run `set` & look for the environment variable
 * Go to the `fcs_body` folder, where most of the Meteor code is
 * Run: `meteor`
+
+## Run the Matrix Hovercraft
+* Open a command prompt to the repo folder
+* Go to the `fcs_aux` folder
+* Activate the virtual environment: `fcs_venv\Scripts\activate`
+* Run the following servers (each in its own command prompt window):
+    * Periodic events scheduler: `celery -A mies beat`
+    * Hovercraft: `celery -A mies worker -l info --concurrency=4 -Q default`
+    * Resident hackers: `celery -A mies worker -l info --concurrency=4 -Q life_events`
+    * Training course actions: `celery -A mies worker -l info --concurrency=4 -Q actions`
