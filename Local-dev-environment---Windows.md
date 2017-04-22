@@ -40,6 +40,10 @@ To setup your local dev environment, you'll need to:
     * Add the Redis folder to your Path environment variable
 
 ## Create a Python virtual environment & install dependencies
-* 
+* virtualenv is a Python library for creating an isolated Python environments, in which your code & its required libraries, in a specific version
+    * Go to the POC folder (the repo that you've cloned `webwidematrix-poc`)
+    * Go to the `fcs_aux` folder, in which most of the Python code is
+    * Copy the `build-venv.sh` script to: `build-venv.bat`
+    * Open a command prompt & run `build-venv.bat`
 
 
