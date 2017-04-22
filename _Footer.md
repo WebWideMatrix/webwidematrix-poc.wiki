@@ -1,2 +1,2 @@
-http://webwidemtrix.org
+http://webwidematrix.org
 The Wachowski groupoid
