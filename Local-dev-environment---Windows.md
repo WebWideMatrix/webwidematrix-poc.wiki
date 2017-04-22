@@ -48,5 +48,5 @@ To setup your local dev environment, you'll need to:
     * This will create a virtualenv called `fcs_venv`, in a folder with that name
     * To activate the virtualenv created, run: `fcs_venv\Scripts\activate`
     * You should see the name of the virtualenv in parans at the beginning of the command prompt
-    * **Important**: always remember to activate your virtual environment, because otherwise you won't be using the right libraries (it will use the libraries installed on your machine, which may be of different version)
+    * **HIGHLY EXTREMELY IMPORTANT NOTE**: always remember to activate your virtual environment, because otherwise you won't be using the right libraries (it will use the libraries installed on your machine, which may be of different version)
 
