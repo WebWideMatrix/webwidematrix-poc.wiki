@@ -53,5 +53,6 @@ To setup your local dev environment, you'll need to:
 ## Run the Building Server
 * Add an environment variable: REDIS_CONFIGURE_KEYSPACE_NOTIFICATIONS = 1
 * Open a command prompt to the repo folder `webwidematrix-poc`
+* Just to make sure you have it, run `set` & look for the environment variable
 * Go to the `fcs_body` folder, where most of the Meteor code is
 * Run: `meteor`
