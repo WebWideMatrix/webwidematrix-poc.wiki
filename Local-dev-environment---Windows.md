@@ -45,5 +45,8 @@ To setup your local dev environment, you'll need to:
     * Go to the `fcs_aux` folder, in which most of the Python code is
     * Copy the `build-venv.sh` script to: `build-venv.bat`
     * Open a command prompt & run `build-venv.bat`
-
+    * This will create a virtualenv called `fcs_venv`, in a folder with that name
+    * To activate the virtualenv created, run: `fcs_venv\Scripts\activate`
+    * You should see the name of the virtualenv in parans at the beginning of the command prompt
+    * **Important**: always remember to activate your virtual environment, because otherwise you won't be using the right libraries (it will use the libraries installed on your machine, which may be of different version)
 
