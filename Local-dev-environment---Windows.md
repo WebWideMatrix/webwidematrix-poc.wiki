@@ -1,4 +1,4 @@
-# Overview
+## Overview
 
 To setup your local dev environment, you'll need to:
 * Get the source code from GitHub
