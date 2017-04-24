@@ -6,7 +6,8 @@ To setup your local dev environment, you'll need to:
 * Install Meteor (Building Server & Matrix Browser)
 * Install Redis for the Cache & Message Queue (Matrix Hovercraft)
 * Create a Python virtual environment & install the required libraries (Matrix Hovercraft)
-* Run the Building Server & Matrix Hovercraft
+* Run the Building Server & configure Twitter login
+* Run the Matrix Hovercraft & training course actions
 
 ## Getting the source code
 * Create an account in GitHub & install Git: 
@@ -56,6 +57,10 @@ To setup your local dev environment, you'll need to:
 * Just to make sure you have it, run `set` & look for the environment variable
 * Go to the `fcs_body` folder, where most of the Meteor code is
 * Run: `meteor`
+* Open your browser & go to: http://localhost:3000
+* Click on `Configure Twitter`
+* Either configure a new Twitter app, or obtain the local dev keys from the project administrator (@dibaunaumh)
+* Sign-in using Twitter
 
 ## Run the Matrix Hovercraft
 * Open a command prompt to the repo folder
