@@ -1,12 +1,12 @@
 ## Overview
 
 To setup your local dev environment, you'll need to:
-[ ] Get the source code from GitHub
-[ ] Install Python & an IDE
-[ ] Install Meteor (Building Server & Matrix Browser)
-[ ] Install Redis for the Cache & Message Queue (Matrix Hovercraft)
-[ ] Create a Python virtual environment & install the required libraries (Matrix Hovercraft)
-[ ] Run the Building Server & Matrix Hovercraft
+* Get the source code from GitHub
+* Install Python & an IDE
+* Install Meteor (Building Server & Matrix Browser)
+* Install Redis for the Cache & Message Queue (Matrix Hovercraft)
+* Create a Python virtual environment & install the required libraries (Matrix Hovercraft)
+* Run the Building Server & Matrix Hovercraft
 
 ## Getting the source code
 * Create an account in GitHub & install Git: 
