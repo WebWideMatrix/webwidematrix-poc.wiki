@@ -1,4 +1,3 @@
-# Extracting concepts & topics from articles
 
 ## Motivation
 * The Web-Wide-Matrix POC project demonstrates how a content feed can be converted into an Organized Space
