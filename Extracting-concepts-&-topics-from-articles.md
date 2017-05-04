@@ -62,3 +62,37 @@
     * LDA
 
 * You can use Python in Apache Spark for initial POC, but later we'll need to switch to Scala
+
+## High-level Design
+* Add an action that writes a clean article text to a common storage - local file system or S3
+    * It should apply to buildings in floor 1
+    * The purpose is to allow the reading of this article by actions that process all buildings in a floor
+
+* Just like with buildings, use smell to attract resident hackers to process floors
+    * Whenever a building is added to floor 1, the smell of the floor should increase
+    * Whenever the smell of the floor is above some threshold, resident will be drawn to apply an action on the floor
+    * Because the smell will be stronger than any building within the floor
+
+* Have 2 actions that apply to Floor 1:
+
+    * Extract characterizing concepts
+        * This action will start an Apache Spark session to run the TF-IDF algorithm on all articles in the floor
+
+        * The articles will be read from the common storage & the MLib TF-IDF algorithm will be applied
+
+        * The Apache Spark session will result in a file, stored in the common storage, listing the most characterizing concepts per each document (the words with the highest TF-IDF score per each document)
+
+        * The action will read the output file from the common storage & update the buildings corresponding to the article with the list of characterizing concepts
+
+        * The smell of the floors will be reset once the action has completed
+
+    * Model topics & classify article
+        * This action will start an Apache Spark session to run the LDA algorithm on all articles in the floor
+
+        * The articles will be read from the common storage & the MLib LDA algorithm will be applied
+
+        * The Apache Spark session will result in a file, stored in the common storage, listing the set of topics (each defined by a list of words) representing the inferred topics, & the classification of each article to the most likely topics
+
+        * The action will read the output file from the common storage, & create new buildings for the topics in the L2 floor. It will also add to the each topic building the list of articles classified to it
+
+        * The smell of the floor will be reset once the action has completed
