@@ -75,7 +75,7 @@
 
 * Have 2 actions that apply to Floor 1:
 
-    * Extract characterizing concepts
+    * *Extract characterizing concepts*
         * This action will start an Apache Spark session to run the TF-IDF algorithm on all articles in the floor
 
         * The articles will be read from the common storage & the MLib TF-IDF algorithm will be applied
@@ -86,7 +86,7 @@
 
         * The smell of the floors will be reset once the action has completed
 
-    * Model topics & classify article
+    * *Model topics & classify article*
         * This action will start an Apache Spark session to run the LDA algorithm on all articles in the floor
 
         * The articles will be read from the common storage & the MLib LDA algorithm will be applied
