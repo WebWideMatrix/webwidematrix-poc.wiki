@@ -84,7 +84,7 @@
 
         * The action will read the output file from the common storage & update the buildings corresponding to the article with the list of characterizing concepts
 
-        * The smell of the floors will be reset once the action has completed
+        * The smell of the floor will be reset once the action has completed
 
     * *Model topics & classify article*
         * This action will start an Apache Spark session to run the LDA algorithm on all articles in the floor
