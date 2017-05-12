@@ -1,8 +1,8 @@
 
 ## Motivation
-* The Web-Wide-Matrix POC project demonstrates how a content feed can be converted into an Organized Space
+* The POC project demonstrates the Web-Wide-Matrix Access & Processing models, thru which a content feed can be converted into an Organized Space
 
-* To do that, it needs to organize content by topics & concepts
+* An important task in this conversion is to organize content by topics & concepts
 
     * For example, layout articles as products in a supermarket, with aisles for topics (Sport/Politics/Technology) & shelves for concepts (NBA/Trump/Python)
 
