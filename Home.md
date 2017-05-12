@@ -1,6 +1,6 @@
 # Welcome to the POC wiki!
 
-For more information on the project visit our [web site](http://webwidematrix.org)
+For general information on the project visit our [web site](http://webwidematrix.org)
 
 ## Getting started
 * Local dev environment setup ([Mac OS](Local-dev-environment---Mac-OS), [Windows](Local-dev-environment---Windows))
