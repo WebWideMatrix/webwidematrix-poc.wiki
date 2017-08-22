@@ -41,14 +41,13 @@ To setup your local dev environment, you'll need to:
     * Go to the `fcs_aux` folder, in which most of the Python code is
     * Open a command prompt & run the `build-venv.sh` script
     * This will create a virtualenv called `fcs_venv`, in a folder with that name
-    * To activate the virtualenv created, run: `. fcs_venv/bin/activate`
+    * To activate the virtualenv created, run: `. ./fcs_venv/bin/activate`
     * You should see the name of the virtualenv in parans at the beginning of the command prompt
     * **HIGHLY EXTREMELY IMPORTANT NOTE**: always remember to activate your virtual environment, because otherwise you won't be using the right libraries (it will use the libraries installed on your machine, which may be of different version)
 
 ## Run the Building Server
-* Add an environment variable: REDIS_CONFIGURE_KEYSPACE_NOTIFICATIONS = 1
-* Open a command prompt to the repo folder `webwidematrix-poc`
-* Just to make sure you have it, run `set` & look for the environment variable
+* Add an environment variable: `export REDIS_CONFIGURE_KEYSPACE_NOTIFICATIONS=1`
+* Open a shell window to the repo folder `webwidematrix-poc`
 * Go to the `fcs_body` folder, where most of the Meteor code is
 * Run: `meteor`
 * Open your browser & go to: http://localhost:3000
@@ -57,10 +56,10 @@ To setup your local dev environment, you'll need to:
 * Sign-in using Twitter
 
 ## Run the Matrix Hovercraft
-* Open a command prompt to the repo folder
+* Open a shell window to the repo folder
 * Go to the `fcs_aux` folder
-* Activate the virtual environment: `fcs_venv\Scripts\activate`
-* Run the following servers (each in its own command prompt window):
+* Activate the virtual environment: `. ./fcs_venv/bin/activate`
+* Run the following servers (each in its own shell window):
     * Periodic events scheduler: `celery -A mies beat`
     * Hovercraft: `celery -A mies worker -l info --concurrency=4 -Q default`
     * Resident hackers: `celery -A mies worker -l info --concurrency=4 -Q life_events`
